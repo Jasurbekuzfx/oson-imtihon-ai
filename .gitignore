@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# App data (uploads, sqlite db)
+data/
+*.db
+
+# Secrets
+.env
+*.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
